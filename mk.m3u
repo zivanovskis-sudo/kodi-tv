@@ -17,3 +17,47 @@ http://tv1.intv.mk:1935/live2/folkklub/index.m3u8
 https://eu.live.skyfolk.mk/live.m3u8
 #EXTINF:-1 tvg-id="TopEstradaTV.mk" group-title="Musik",TopEstrada
 http://live.topestrada.com/live/topestrada/playlist.m3u8
+#EXTINF:-1 group-title="Serbien",RTV 1 Vojvodina
+http://212.200.230.50:1935/RTV/rtv1/playlist.m3u8
+#EXTINF:-1 group-title="Serbien",RTV 2 Vojvodina
+http://212.200.230.50:1935/RTV/rtv2/playlist.m3u8
+#EXTINF:-1 group-title="Serbien",Kurir TV
+https://static.am.mediaoutcast.com/storage/nQJnjJkO/nQJnjJkO/stream/O68x4o8g/720p/720p.m3u8
+#EXTINF:-1 group-title="Serbien",Blic TV
+https://edge-rs-06.maksnet.tv/blictv-secure/smil:blictv-secure.smil/playlist.m3u8
+#EXTINF:-1 group-title="Serbien",Novosadska TV
+https://live.novosadska.tv/hls/mystream.m3u8
+#EXTINF:-1 group-title="Serbien",TV AS
+https://stream.toobimedia.org/public/assabac.m3u8
+#EXTINF:-1 group-title="Serbien",SOS Kanal Plus
+https://edge-rs-04.maksnet.tv/soskanalplus/soskanalplus.stream/playlist.m3u8
+#EXTINF:-1 group-title="Serbien",TV Kragujevac
+https://edge-rs-03.maksnet.tv/rtvkg/uzivo/playlist.m3u8
+#EXTINF:-1 group-title="Serbien",RTV Novi Pazar
+https://tv.rtvnp.rs/stream.m3u8
+#EXTINF:-1 group-title="Serbien",TV Hram
+https://vod1.laki.eu/live/hram/index.m3u8
+#EXTINF:-1 group-title="Serbien",TDI Radio TV
+https://peer2.tdiradio.com/static/streaming-playlists/hls/8f5d84ce-e8ac-4109-9975-9665f5605557/master.m3u8
+#EXTINF:-1 group-title="Kroatien",CMC TV
+https://stream.cmctv.hr:49998/cmc/live.m3u8
+#EXTINF:-1 group-title="Kroatien",Klape i Tambure TV
+https://stream.cmctv.hr:49998/kit/live.m3u8
+#EXTINF:-1 group-title="Kroatien",TV Jadran
+https://tvjadran.stream.agatin.hr:3412/live/tvjadranlive.m3u8
+#EXTINF:-1 group-title="Kroatien",TV Nova (Kroatien)
+https://stream.agatin.hr:3727/live/tvnovalive.m3u8
+#EXTINF:-1 group-title="Kroatien",SBTV
+https://live.leveex.hr/hls/live.m3u8
+#EXTINF:-1 group-title="Kroatien",Osječka TV
+https://live.osjecka.com/live/index.m3u8
+#EXTINF:-1 group-title="Bosnien",RTRS Plus
+https://pluslive.rtrs.tv/plus/plus/playlist.m3u8
+#EXTINF:-1 group-title="Bosnien",RTV Zenica
+https://stream.rtvze.ba/live/123/123.m3u8
+#EXTINF:-1 group-title="Bosnien",Newsmax Balkans
+https://newsmaxadria.mts-si.tv/newsmaxadria/index.m3u8
+#EXTINF:-1 group-title="Montenegro",TVCG MNE
+https://rtcg-live-open.morescreens.com/RTCG_1_004/playlist.m3u8
+#EXTINF:-1 group-title="Montenegro",TV Nikšić
+https://tv.rtv-niksic.me/hls/stream.m3u8
