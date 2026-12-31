@@ -71,3 +71,47 @@ https://balkanmedia.dynu.net/hls/tv5web.m3u8
 https://rtcg-live-open.morescreens.com/RTCG_1_004/playlist.m3u8
 #EXTINF:-1 group-title="Montenegro",TV Nikšić
 https://tv.rtv-niksic.me/hls/stream.m3u8
+#EXTINF:-1 group-title="Bulgarien",BNT 1
+https://shift03.isp.bg/BNT1_HD/index.m3u8
+#EXTINF:-1 group-title="Bulgarien",BNT 2 (Test)
+https://shift03.isp.bg/BNT2_HD/index.m3u8
+#EXTINF:-1 group-title="Bulgarien",BNT 3 (Test)
+https://shift03.isp.bg/BNT3_HD/index.m3u8
+#EXTINF:-1 group-title="Bulgarien",BNT 4 (Test)
+https://shift03.isp.bg/BNT4_HD/index.m3u8
+#EXTINF:-1 group-title="Bulgarien",City TV (Test)
+https://tv.city.bg/play/tshls/citytv/index.m3u8
+#EXTINF:-1 group-title="Bulgarien",Magic TV (Test)
+https://bss1.neterra.tv/magictv/magictv.m3u8
+#EXTINF:-1 group-title="Bulgarien",The Voice TV (Test)
+https://bss1.neterra.tv/thevoice/thevoice.m3u8
+#EXTINF:-1 group-title="Bulgarien",Tiankov Folk (Test)
+https://streamer103.neterra.tv/tiankov-folk/live.m3u8
+#EXTINF:-1 group-title="Bulgarien",Travel TV (Test)
+https://streamer103.neterra.tv/travel/live.m3u8
+#EXTINF:-1 group-title="Bulgarien",This is Bulgaria (Test)
+https://streamer103.neterra.tv/thisisbulgaria/live.m3u8
+#EXTINF:-1 group-title="Griechenland",ERT News
+https://ert-ucdn.broadpeak-aas.com/bpk-tv/ERTNews/default/index.m3u8
+#EXTINF:-1 group-title="Griechenland",Alpha TV
+https://alphatvlive2.siliconweb.com/alphatvlive/live_abr/playlist.m3u8
+#EXTINF:-1 group-title="Griechenland",ERT Cosmos (Test)
+https://ert-ucdn.broadpeak-aas.com/bpk-tv/ERTCosmos/default/index.m3u8
+#EXTINF:-1 group-title="Griechenland",Skai TV (Test)
+http://skai-live-back.siliconweb.com/media/cambria4/index.m3u8
+#EXTINF:-1 group-title="Griechenland",Kontra Channel (Test)
+https://kontralive.siliconweb.com/live/kontratv/playlist.m3u8
+#EXTINF:-1 group-title="Griechenland",Epsilon TV (Test)
+https://neon.streams.gr:8081/epsilontv/index.m3u8
+#EXTINF:-1 group-title="Griechenland",Naftemporiki TV (Test)
+https://telmaco.ascdn.broadpeak.io/nafteboriki/default/index.m3u8
+#EXTINF:-1 group-title="Griechenland",Star Kentrikis Elladas (Test)
+https://telmaco-cdn.akamaized.net/starcgr/default/index.m3u8
+#EXTINF:-1 group-title="Griechenland",Kriti TV (Test)
+https://cretetvlive.siliconweb.com/cretetv/liveabr/playlist.m3u8
+#EXTINF:-1 group-title="Griechenland",Vergina TV (Test)
+https://verginanews.gr:8443/hls_live/stream1.m3u8
+#EXTINF:-1 group-title="Griechenland",Acheloos TV (Test)
+https://acheloostv.streamings.gr/live/stream/index.m3u8
+#EXTINF:-1 group-title="Griechenland",Real Music TV (Test)
+https://webtv.topwebhost.gr:3302/stream/play.m3u8
