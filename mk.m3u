@@ -1,0 +1,19 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="Sitel.mk" group-title="Mazedonien",Sitel
+https://teve.mk/tvstanici/s1/playlist.m3u8
+#EXTINF:-1 tvg-id="Kanal5.mk" group-title="Mazedonien",Kanal 5
+https://teve.mk/tvstanici/2/playlist.m3u8
+#EXTINF:-1 tvg-id="NasaTV.mk" group-title="Mazedonien",Naša TV
+https://stream.nasatv.com.mk/hls/nasatv_live.m3u8
+#EXTINF:-1 tvg-id="Kanal8.mk" group-title="Mazedonien",Kanal 8
+https://tv.kanal8.mk/live/kanal8.m3u8
+#EXTINF:-1 tvg-id="TVZdravkin.mk" group-title="Mazedonien",TV Zdravkin
+http://zdravkin.hugo.mk:1935/live/zdravkin/playlist.m3u8
+#EXTINF:-1 tvg-id="INTVAustralia.au" group-title="Mazedonien",INTV Australia
+http://tv1.intv.mk:1935/live/intv/index.m3u8
+#EXTINF:-1 tvg-id="FolkKlubTV.au" group-title="Musik",Folk Klub
+http://tv1.intv.mk:1935/live2/folkklub/index.m3u8
+#EXTINF:-1 tvg-id="SkyFolkTV.mk" group-title="Musik",Sky Folk
+https://eu.live.skyfolk.mk/live.m3u8
+#EXTINF:-1 tvg-id="TopEstradaTV.mk" group-title="Musik",TopEstrada
+http://live.topestrada.com/live/topestrada/playlist.m3u8
