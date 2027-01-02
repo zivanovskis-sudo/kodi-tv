@@ -1,458 +1,458 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="Sitel.mk" group-title="Mazedonien",Sitel
+#EXTINF:-1 tvg-id="Sitel.mk" tvg-logo="https://raw.githubusercontent.com/zivanovskis-sudo/kodi-tv/main/logos/mazedonien.png" group-title="Mazedonien",Sitel
 https://teve.mk/tvstanici/s1/playlist.m3u8
-#EXTINF:-1 tvg-id="Kanal5.mk" group-title="Mazedonien",Kanal 5
+#EXTINF:-1 tvg-id="Kanal5.mk" tvg-logo="https://raw.githubusercontent.com/zivanovskis-sudo/kodi-tv/main/logos/mazedonien.png" group-title="Mazedonien",Kanal 5
 https://teve.mk/tvstanici/2/playlist.m3u8
-#EXTINF:-1 tvg-id="NasaTV.mk" group-title="Mazedonien",Naša TV
+#EXTINF:-1 tvg-id="NasaTV.mk" tvg-logo="https://raw.githubusercontent.com/zivanovskis-sudo/kodi-tv/main/logos/mazedonien.png" group-title="Mazedonien",Naša TV
 https://stream.nasatv.com.mk/hls/nasatv_live.m3u8
-#EXTINF:-1 tvg-id="Kanal8.mk" group-title="Mazedonien",Kanal 8
+#EXTINF:-1 tvg-id="Kanal8.mk" tvg-logo="https://raw.githubusercontent.com/zivanovskis-sudo/kodi-tv/main/logos/mazedonien.png" group-title="Mazedonien",Kanal 8
 https://tv.kanal8.mk/live/kanal8.m3u8
-#EXTINF:-1 tvg-id="TVZdravkin.mk" group-title="Mazedonien",TV Zdravkin
+#EXTINF:-1 tvg-id="TVZdravkin.mk" tvg-logo="https://raw.githubusercontent.com/zivanovskis-sudo/kodi-tv/main/logos/mazedonien.png" group-title="Mazedonien",TV Zdravkin
 http://zdravkin.hugo.mk:1935/live/zdravkin/playlist.m3u8
-#EXTINF:-1 tvg-id="INTVAustralia.au" group-title="Mazedonien",INTV Australia
+#EXTINF:-1 tvg-id="INTVAustralia.au" tvg-logo="https://raw.githubusercontent.com/zivanovskis-sudo/kodi-tv/main/logos/mazedonien.png" group-title="Mazedonien",INTV Australia
 http://tv1.intv.mk:1935/live/intv/index.m3u8
-#EXTINF:-1 tvg-id="FolkKlubTV.au" group-title="Mazedonien;Musik",Folk Klub
+#EXTINF:-1 tvg-id="FolkKlubTV.au" tvg-logo="https://raw.githubusercontent.com/zivanovskis-sudo/kodi-tv/main/logos/mazedonien-musik.png" group-title="Mazedonien;Musik",Folk Klub
 http://tv1.intv.mk:1935/live2/folkklub/index.m3u8
-#EXTINF:-1 tvg-id="SkyFolkTV.mk" group-title="Mazedonien;Musik",Sky Folk
+#EXTINF:-1 tvg-id="SkyFolkTV.mk" tvg-logo="https://raw.githubusercontent.com/zivanovskis-sudo/kodi-tv/main/logos/mazedonien-musik.png" group-title="Mazedonien;Musik",Sky Folk
 https://eu.live.skyfolk.mk/live.m3u8
-#EXTINF:-1 tvg-id="TopEstradaTV.mk" group-title="Mazedonien;Musik",TopEstrada
+#EXTINF:-1 tvg-id="TopEstradaTV.mk" tvg-logo="https://raw.githubusercontent.com/zivanovskis-sudo/kodi-tv/main/logos/mazedonien-musik.png" group-title="Mazedonien;Musik",TopEstrada
 http://live.topestrada.com/live/topestrada/playlist.m3u8
-#EXTINF:-1 group-title="Serbien",RTV 1 Vojvodina
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/zivanovskis-sudo/kodi-tv/main/logos/serbien.png" group-title="Serbien",RTV 1 Vojvodina
 http://212.200.230.50:1935/RTV/rtv1/playlist.m3u8
-#EXTINF:-1 group-title="Serbien",RTV 2 Vojvodina
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/zivanovskis-sudo/kodi-tv/main/logos/serbien.png" group-title="Serbien",RTV 2 Vojvodina
 http://212.200.230.50:1935/RTV/rtv2/playlist.m3u8
-#EXTINF:-1 group-title="Serbien",Kurir TV
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/zivanovskis-sudo/kodi-tv/main/logos/serbien.png" group-title="Serbien",Kurir TV
 https://static.am.mediaoutcast.com/storage/nQJnjJkO/nQJnjJkO/stream/O68x4o8g/720p/720p.m3u8
-#EXTINF:-1 group-title="Serbien",Blic TV
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/zivanovskis-sudo/kodi-tv/main/logos/serbien.png" group-title="Serbien",Blic TV
 https://edge-rs-06.maksnet.tv/blictv-secure/smil:blictv-secure.smil/playlist.m3u8
-#EXTINF:-1 group-title="Serbien",Novosadska TV
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/zivanovskis-sudo/kodi-tv/main/logos/serbien.png" group-title="Serbien",Novosadska TV
 https://live.novosadska.tv/hls/mystream.m3u8
-#EXTINF:-1 group-title="Serbien",TV AS
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/zivanovskis-sudo/kodi-tv/main/logos/serbien.png" group-title="Serbien",TV AS
 https://stream.toobimedia.org/public/assabac.m3u8
-#EXTINF:-1 group-title="Serbien",SOS Kanal Plus
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/zivanovskis-sudo/kodi-tv/main/logos/serbien.png" group-title="Serbien",SOS Kanal Plus
 https://edge-rs-04.maksnet.tv/soskanalplus/soskanalplus.stream/playlist.m3u8
-#EXTINF:-1 group-title="Serbien",TV Kragujevac
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/zivanovskis-sudo/kodi-tv/main/logos/serbien.png" group-title="Serbien",TV Kragujevac
 https://edge-rs-03.maksnet.tv/rtvkg/uzivo/playlist.m3u8
-#EXTINF:-1 group-title="Serbien",RTV Novi Pazar
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/zivanovskis-sudo/kodi-tv/main/logos/serbien.png" group-title="Serbien",RTV Novi Pazar
 https://tv.rtvnp.rs/stream.m3u8
-#EXTINF:-1 group-title="Serbien",TV Hram
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/zivanovskis-sudo/kodi-tv/main/logos/serbien.png" group-title="Serbien",TV Hram
 https://vod1.laki.eu/live/hram/index.m3u8
-#EXTINF:-1 group-title="Serbien;Musik",TDI Radio TV
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/zivanovskis-sudo/kodi-tv/main/logos/serbien-musik.png" group-title="Serbien;Musik",TDI Radio TV
 https://peer2.tdiradio.com/static/streaming-playlists/hls/8f5d84ce-e8ac-4109-9975-9665f5605557/master.m3u8
-#EXTINF:-1 group-title="Serbien",KTV
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/zivanovskis-sudo/kodi-tv/main/logos/serbien.png" group-title="Serbien",KTV
 https://ktvuzivo.rs/memfs/aa5f6ceb-b0e8-46a1-becf-348613489702.m3u8
-#EXTINF:-1 group-title="Serbien",TV Pirot
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/zivanovskis-sudo/kodi-tv/main/logos/serbien.png" group-title="Serbien",TV Pirot
 https://edge-rs-01.maksnet.tv/tvpirot/uzivo/playlist.m3u8
-#EXTINF:-1 group-title="Serbien;Musik",Radio Hit FM TV
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/zivanovskis-sudo/kodi-tv/main/logos/serbien-musik.png" group-title="Serbien;Musik",Radio Hit FM TV
 https://peer2.tdiradio.com/static/streaming-playlists/hls/bab99862-ec1c-474f-9a02-4f8c8677d565/0.m3u8
-#EXTINF:-1 group-title="Serbien;Musik",Radio Karolina TV
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/zivanovskis-sudo/kodi-tv/main/logos/serbien-musik.png" group-title="Serbien;Musik",Radio Karolina TV
 https://peer2.tdiradio.com/static/streaming-playlists/hls/4207de1d-52e8-4591-ad9e-218069b864d1/0.m3u8
-#EXTINF:-1 group-title="Serbien;Musik",Radio Lola
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/zivanovskis-sudo/kodi-tv/main/logos/serbien-musik.png" group-title="Serbien;Musik",Radio Lola
 https://peer2.tdiradio.com/static/streaming-playlists/hls/7c3ea8d3-49dc-4e1b-8b1e-dc6fab71f5cf/0.m3u8
-#EXTINF:-1 group-title="Kroatien;Musik",CMC TV
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/zivanovskis-sudo/kodi-tv/main/logos/kroatien-musik.png" group-title="Kroatien;Musik",CMC TV
 https://stream.cmctv.hr:49998/cmc/live.m3u8
-#EXTINF:-1 group-title="Kroatien;Musik",Klape i Tambure TV
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/zivanovskis-sudo/kodi-tv/main/logos/kroatien-musik.png" group-title="Kroatien;Musik",Klape i Tambure TV
 https://stream.cmctv.hr:49998/kit/live.m3u8
-#EXTINF:-1 group-title="Kroatien",TV Jadran
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/zivanovskis-sudo/kodi-tv/main/logos/kroatien.png" group-title="Kroatien",TV Jadran
 https://tvjadran.stream.agatin.hr:3412/live/tvjadranlive.m3u8
-#EXTINF:-1 group-title="Kroatien",TV Nova (Kroatien)
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/zivanovskis-sudo/kodi-tv/main/logos/kroatien.png" group-title="Kroatien",TV Nova (Kroatien)
 https://stream.agatin.hr:3727/live/tvnovalive.m3u8
-#EXTINF:-1 group-title="Kroatien",SBTV
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/zivanovskis-sudo/kodi-tv/main/logos/kroatien.png" group-title="Kroatien",SBTV
 https://live.leveex.hr/hls/live.m3u8
-#EXTINF:-1 group-title="Kroatien",Osječka TV
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/zivanovskis-sudo/kodi-tv/main/logos/kroatien.png" group-title="Kroatien",Osječka TV
 https://live.osjecka.com/live/index.m3u8
-#EXTINF:-1 group-title="Bosnien",RTRS Plus
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/zivanovskis-sudo/kodi-tv/main/logos/bosnien.png" group-title="Bosnien",RTRS Plus
 https://pluslive.rtrs.tv/plus/plus/playlist.m3u8
-#EXTINF:-1 group-title="Bosnien",RTV Zenica
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/zivanovskis-sudo/kodi-tv/main/logos/bosnien.png" group-title="Bosnien",RTV Zenica
 https://stream.rtvze.ba/live/123/123.m3u8
-#EXTINF:-1 group-title="Bosnien",Newsmax Balkans
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/zivanovskis-sudo/kodi-tv/main/logos/bosnien.png" group-title="Bosnien",Newsmax Balkans
 https://newsmaxadria.mts-si.tv/newsmaxadria/index.m3u8
-#EXTINF:-1 group-title="Bosnien",Televizija 5
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/zivanovskis-sudo/kodi-tv/main/logos/bosnien.png" group-title="Bosnien",Televizija 5
 https://balkanmedia.dynu.net/hls/tv5web.m3u8
-#EXTINF:-1 group-title="Montenegro",TVCG MNE
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/zivanovskis-sudo/kodi-tv/main/logos/montenegro.png" group-title="Montenegro",TVCG MNE
 https://rtcg-live-open.morescreens.com/RTCG_1_004/playlist.m3u8
-#EXTINF:-1 group-title="Montenegro",TV Nikšić
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/zivanovskis-sudo/kodi-tv/main/logos/montenegro.png" group-title="Montenegro",TV Nikšić
 https://tv.rtv-niksic.me/hls/stream.m3u8
-#EXTINF:-1 group-title="Bulgarien",BNT 1
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/zivanovskis-sudo/kodi-tv/main/logos/bulgarien.png" group-title="Bulgarien",BNT 1
 https://shift03.isp.bg/BNT1_HD/index.m3u8
-#EXTINF:-1 group-title="Bulgarien",BNT 2
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/zivanovskis-sudo/kodi-tv/main/logos/bulgarien.png" group-title="Bulgarien",BNT 2
 https://shift03.isp.bg/BNT2_HD/index.m3u8
-#EXTINF:-1 group-title="Bulgarien",BNT 3
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/zivanovskis-sudo/kodi-tv/main/logos/bulgarien.png" group-title="Bulgarien",BNT 3
 https://shift03.isp.bg/BNT3_HD/index.m3u8
-#EXTINF:-1 group-title="Bulgarien",BNT 4
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/zivanovskis-sudo/kodi-tv/main/logos/bulgarien.png" group-title="Bulgarien",BNT 4
 https://shift03.isp.bg/BNT4_HD/index.m3u8
-#EXTINF:-1 group-title="Bulgarien;Musik",City TV
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/zivanovskis-sudo/kodi-tv/main/logos/bulgarien-musik.png" group-title="Bulgarien;Musik",City TV
 https://tv.city.bg/play/tshls/citytv/index.m3u8
-#EXTINF:-1 group-title="Bulgarien;Musik",Magic TV
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/zivanovskis-sudo/kodi-tv/main/logos/bulgarien-musik.png" group-title="Bulgarien;Musik",Magic TV
 https://bss1.neterra.tv/magictv/magictv.m3u8
-#EXTINF:-1 group-title="Bulgarien;Musik",The Voice TV
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/zivanovskis-sudo/kodi-tv/main/logos/bulgarien-musik.png" group-title="Bulgarien;Musik",The Voice TV
 https://bss1.neterra.tv/thevoice/thevoice.m3u8
-#EXTINF:-1 group-title="Bulgarien;Musik",Tiankov Folk
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/zivanovskis-sudo/kodi-tv/main/logos/bulgarien-musik.png" group-title="Bulgarien;Musik",Tiankov Folk
 https://streamer103.neterra.tv/tiankov-folk/live.m3u8
-#EXTINF:-1 group-title="Bulgarien",Travel TV
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/zivanovskis-sudo/kodi-tv/main/logos/bulgarien.png" group-title="Bulgarien",Travel TV
 https://streamer103.neterra.tv/travel/live.m3u8
-#EXTINF:-1 group-title="Bulgarien",This is Bulgaria
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/zivanovskis-sudo/kodi-tv/main/logos/bulgarien.png" group-title="Bulgarien",This is Bulgaria
 https://streamer103.neterra.tv/thisisbulgaria/live.m3u8
-#EXTINF:-1 group-title="Bulgarien;Musik",Tiankov Orient Folk
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/zivanovskis-sudo/kodi-tv/main/logos/bulgarien-musik.png" group-title="Bulgarien;Musik",Tiankov Orient Folk
 https://streamer103.neterra.tv/tiankov-orient/live.m3u8
-#EXTINF:-1 group-title="Bulgarien;Musik",RMTV
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/zivanovskis-sudo/kodi-tv/main/logos/bulgarien-musik.png" group-title="Bulgarien;Musik",RMTV
 https://transcoder1.bitcare.eu/streaming/rimextv/rmtv.m3u8
-#EXTINF:-1 group-title="Griechenland",ERT News
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/zivanovskis-sudo/kodi-tv/main/logos/griechenland.png" group-title="Griechenland",ERT News
 https://ert-ucdn.broadpeak-aas.com/bpk-tv/ERTNews/default/index.m3u8
-#EXTINF:-1 group-title="Griechenland",Alpha TV
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/zivanovskis-sudo/kodi-tv/main/logos/griechenland.png" group-title="Griechenland",Alpha TV
 https://alphatvlive2.siliconweb.com/alphatvlive/live_abr/playlist.m3u8
-#EXTINF:-1 group-title="Griechenland",ERT Cosmos
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/zivanovskis-sudo/kodi-tv/main/logos/griechenland.png" group-title="Griechenland",ERT Cosmos
 https://ert-ucdn.broadpeak-aas.com/bpk-tv/ERTCosmos/default/index.m3u8
-#EXTINF:-1 group-title="Griechenland",Skai TV
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/zivanovskis-sudo/kodi-tv/main/logos/griechenland.png" group-title="Griechenland",Skai TV
 http://skai-live-back.siliconweb.com/media/cambria4/index.m3u8
-#EXTINF:-1 group-title="Griechenland",Kontra Channel
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/zivanovskis-sudo/kodi-tv/main/logos/griechenland.png" group-title="Griechenland",Kontra Channel
 https://kontralive.siliconweb.com/live/kontratv/playlist.m3u8
-#EXTINF:-1 group-title="Griechenland",Epsilon TV
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/zivanovskis-sudo/kodi-tv/main/logos/griechenland.png" group-title="Griechenland",Epsilon TV
 https://neon.streams.gr:8081/epsilontv/index.m3u8
-#EXTINF:-1 group-title="Griechenland",Naftemporiki TV
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/zivanovskis-sudo/kodi-tv/main/logos/griechenland.png" group-title="Griechenland",Naftemporiki TV
 https://telmaco.ascdn.broadpeak.io/nafteboriki/default/index.m3u8
-#EXTINF:-1 group-title="Griechenland",Star Kentrikis Elladas
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/zivanovskis-sudo/kodi-tv/main/logos/griechenland.png" group-title="Griechenland",Star Kentrikis Elladas
 https://telmaco-cdn.akamaized.net/starcgr/default/index.m3u8
-#EXTINF:-1 group-title="Griechenland",Kriti TV
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/zivanovskis-sudo/kodi-tv/main/logos/griechenland.png" group-title="Griechenland",Kriti TV
 https://cretetvlive.siliconweb.com/cretetv/liveabr/playlist.m3u8
-#EXTINF:-1 group-title="Griechenland",Vergina TV
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/zivanovskis-sudo/kodi-tv/main/logos/griechenland.png" group-title="Griechenland",Vergina TV
 https://verginanews.gr:8443/hls_live/stream1.m3u8
-#EXTINF:-1 group-title="Griechenland",Acheloos TV
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/zivanovskis-sudo/kodi-tv/main/logos/griechenland.png" group-title="Griechenland",Acheloos TV
 https://acheloostv.streamings.gr/live/stream/index.m3u8
-#EXTINF:-1 group-title="Griechenland;Musik",Real Music TV
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/zivanovskis-sudo/kodi-tv/main/logos/griechenland-musik.png" group-title="Griechenland;Musik",Real Music TV
 https://webtv.topwebhost.gr:3302/stream/play.m3u8
-#EXTINF:-1 group-title="Griechenland;Musik",Panik TV
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/zivanovskis-sudo/kodi-tv/main/logos/griechenland-musik.png" group-title="Griechenland;Musik",Panik TV
 https://livetv.streams.ovh:1936/paniktv/paniktv/playlist.m3u8
-#EXTINF:-1 group-title="Griechenland;Musik",Ellinikos FM
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/zivanovskis-sudo/kodi-tv/main/logos/griechenland-musik.png" group-title="Griechenland;Musik",Ellinikos FM
 https://rtmp.win:3603/live/ellinikosfmlive.m3u8
-#EXTINF:-1 group-title="Griechenland;Musik",NRG 91
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/zivanovskis-sudo/kodi-tv/main/logos/griechenland-musik.png" group-title="Griechenland;Musik",NRG 91
 http://tv.nrg91.gr:1935/onweb/live/master.m3u8
-#EXTINF:-1 group-title="Griechenland;Musik",Groovy TV
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/zivanovskis-sudo/kodi-tv/main/logos/griechenland-musik.png" group-title="Griechenland;Musik",Groovy TV
 http://web.onair-radio.eu:1935/groovytv/groovytv/playlist.m3u8
-#EXTINF:-1 group-title="Griechenland;Musik",Baraza TV
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/zivanovskis-sudo/kodi-tv/main/logos/griechenland-musik.png" group-title="Griechenland;Musik",Baraza TV
 https://eco.streams.ovh:8081/barazatv/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Slowenien;Musik",TV Veseljak Golica
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/zivanovskis-sudo/kodi-tv/main/logos/slowenien-musik.png" group-title="Slowenien;Musik",TV Veseljak Golica
 https://radio.serv.si/VeseljakGolicaTV/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Kosovo",Kohavision
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/zivanovskis-sudo/kodi-tv/main/logos/kosovo.png" group-title="Kosovo",Kohavision
 https://gjirafa-video-live.gjirafa.net/gjvideo-livestream/lj9-pxm-o53-rp0/tracks-v4a1/mono.m3u8
-#EXTINF:-1 group-title="Kosovo",RTK 3
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/zivanovskis-sudo/kodi-tv/main/logos/kosovo.png" group-title="Kosovo",RTK 3
 https://gjirafa-video-live.gjirafa.net/gjvideo-livestream/rtk3/index.m3u8
-#EXTINF:-1 group-title="Kosovo",RTV21
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/zivanovskis-sudo/kodi-tv/main/logos/kosovo.png" group-title="Kosovo",RTV21
 https://gjirafa-video-live.gjirafa.net/gjvideo-live/2cz-npl-jfn-9he/tracks-v2a1/mono.m3u8
-#EXTINF:-1 group-title="Kosovo",T7
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/zivanovskis-sudo/kodi-tv/main/logos/kosovo.png" group-title="Kosovo",T7
 https://gjirafa-video-live.gjirafa.net/gjvideo-livestream-specific/1z8-byc-4ee-lc9/index.m3u8
-#EXTINF:-1 group-title="Kosovo",TV Arta
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/zivanovskis-sudo/kodi-tv/main/logos/kosovo.png" group-title="Kosovo",TV Arta
 https://gjirafa-video-live.gjirafa.net/gjvideo-live/mps-vgx-u9p-qv1/index.m3u8
-#EXTINF:-1 group-title="Kosovo",TV Syri
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/zivanovskis-sudo/kodi-tv/main/logos/kosovo.png" group-title="Kosovo",TV Syri
 https://gjirafa-video-live.gjirafa.net/gjvideo-live/xej-xnb-ba0-kup/index.m3u8
-#EXTINF:-1 group-title="Albanien;Musik",AlbKanale Music TV
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/zivanovskis-sudo/kodi-tv/main/logos/albanien-musik.png" group-title="Albanien;Musik",AlbKanale Music TV
 https://albportal.net/albkanalemusic.m3u8
-#EXTINF:-1 group-title="Angola",TV Zimbo
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/zivanovskis-sudo/kodi-tv/main/logos/angola.png" group-title="Angola",TV Zimbo
 https://sgn-cdn-video.vods2africa.com/Tv-Zimbo/index.m3u8
-#EXTINF:-1 group-title="Angola;Afrika Musik",Muzangala TV
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/zivanovskis-sudo/kodi-tv/main/logos/angola-musik.png" group-title="Angola;Afrika Musik",Muzangala TV
 https://5cf4a2c2512a2.streamlock.net/tvmuzangala/tvmuzangala/playlist.m3u8
-#EXTINF:-1 group-title="Angola",KK TV Angola
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/zivanovskis-sudo/kodi-tv/main/logos/angola.png" group-title="Angola",KK TV Angola
 https://w1.manasat.com/ktv-angola/smil:ktv-angola.smil/playlist.m3u8
-#EXTINF:-1 group-title="Afrika Musik",Afroculture TV
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/zivanovskis-sudo/kodi-tv/main/logos/afrika-musik.png" group-title="Afrika Musik",Afroculture TV
 https://streamtv.cmediahosthosting.net:3836/live/myafroculturelive.m3u8
-#EXTINF:-1 group-title="Afrika Musik",Afrobeats
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/zivanovskis-sudo/kodi-tv/main/logos/afrika-musik.png" group-title="Afrika Musik",Afrobeats
 https://stream.ecable.tv/afrobeats/index.m3u8
-#EXTINF:-1 group-title="Afrika Musik",A2i Music
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/zivanovskis-sudo/kodi-tv/main/logos/afrika-musik.png" group-title="Afrika Musik",A2i Music
 https://stream.sen-gt.com/A2iMusic/myStream/playlist.m3u8
-#EXTINF:-1 group-title="Afrika Musik",EBS Musika
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/zivanovskis-sudo/kodi-tv/main/logos/afrika-musik.png" group-title="Afrika Musik",EBS Musika
 https://rpn.bozztv.com/ebstv/ebsmusika/index.m3u8
-#EXTINF:-1 group-title="Afrika Musik",JustGospel TV
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/zivanovskis-sudo/kodi-tv/main/logos/afrika-musik.png" group-title="Afrika Musik",JustGospel TV
 https://tv.justgospelrtv.co.za/hls/stream.m3u8
-#EXTINF:-1 group-title="Afrika Musik",Wazobia Max TV
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/zivanovskis-sudo/kodi-tv/main/logos/afrika-musik.png" group-title="Afrika Musik",Wazobia Max TV
 https://wazobia.live:8333/channel/wmax.m3u8
-#EXTINF:-1 group-title="Brasilien",SBT
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/zivanovskis-sudo/kodi-tv/main/logos/brasilien.png" group-title="Brasilien",SBT
 https://sbt.cdnsimba.com.br/bpk-tv/SBTrj/default/index.m3u8
-#EXTINF:-1 group-title="Brasilien",SBT News
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/zivanovskis-sudo/kodi-tv/main/logos/brasilien.png" group-title="Brasilien",SBT News
 https://dai.google.com/linear/hls/event/1XSOdtQ0SH2G8OEmEfGgjQ/master.m3u8
-#EXTINF:-1 group-title="Brasilien",Record News
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/zivanovskis-sudo/kodi-tv/main/logos/brasilien.png" group-title="Brasilien",Record News
 https://rnw-rn.otteravision.com/rnw/rn/rnw_rn.m3u8
-#EXTINF:-1 group-title="Brasilien",TV Cultura
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/zivanovskis-sudo/kodi-tv/main/logos/brasilien.png" group-title="Brasilien",TV Cultura
 https://player-tvcultura.stream.uol.com.br/live/tvcultura.m3u8
-#EXTINF:-1 group-title="Brasilien",TV Brasil
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/zivanovskis-sudo/kodi-tv/main/logos/brasilien.png" group-title="Brasilien",TV Brasil
 https://tvbrasil-stream.ebc.com.br/index.m3u8
-#EXTINF:-1 group-title="Brasilien",TV Brasil Internacional
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/zivanovskis-sudo/kodi-tv/main/logos/brasilien.png" group-title="Brasilien",TV Brasil Internacional
 https://tvbrasilinternacional-stream.ebc.com.br/index.m3u8
-#EXTINF:-1 group-title="Brasilien",RedeTV! Mais
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/zivanovskis-sudo/kodi-tv/main/logos/brasilien.png" group-title="Brasilien",RedeTV! Mais
 https://cdn.live.br1.jmvstream.com/webtv/AVJ-15235/playlist/playlist.m3u8
-#EXTINF:-1 group-title="Brasilien",ge Fast (Sport)
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/zivanovskis-sudo/kodi-tv/main/logos/brasilien.png" group-title="Brasilien",ge Fast (Sport)
 https://dfr80qz435crc.cloudfront.net/EFGH/Amagi/Globo/GE_Fast_BR/GE_Fast.m3u8
-#EXTINF:-1 group-title="Brasilien",Rede Brasil
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/zivanovskis-sudo/kodi-tv/main/logos/brasilien.png" group-title="Brasilien",Rede Brasil
 https://redebrasil.nuvemplay.live/hls/stream.m3u8
-#EXTINF:-1 group-title="Brasilien",Canal UOL
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/zivanovskis-sudo/kodi-tv/main/logos/brasilien.png" group-title="Brasilien",Canal UOL
 https://video24.mais.uol.com.br/live/6146.m3u8
-#EXTINF:-1 group-title="Brasilien",VEJA+ TV
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/zivanovskis-sudo/kodi-tv/main/logos/brasilien.png" group-title="Brasilien",VEJA+ TV
 https://gpa-vja.otteravision.com/gpa/vja/vja.m3u8
-#EXTINF:-1 group-title="Brasilien",Rede Minas
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/zivanovskis-sudo/kodi-tv/main/logos/brasilien.png" group-title="Brasilien",Rede Minas
 https://8hzcavccys.zoeweb.tv/redeminas/ngrp:redeminas_all/playlist.m3u8
-#EXTINF:-1 group-title="Brasilien",TVE RS
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/zivanovskis-sudo/kodi-tv/main/logos/brasilien.png" group-title="Brasilien",TVE RS
 https://streaming.procergs.com.br:8443/tve/stve/playlist.m3u8
-#EXTINF:-1 group-title="Brasilien",TV A Crítica
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/zivanovskis-sudo/kodi-tv/main/logos/brasilien.png" group-title="Brasilien",TV A Crítica
 https://cdn.live.br1.jmvstream.com/w/LVW-20715/LVW20715_50E3x2MCm2/playlist.m3u8
-#EXTINF:-1 group-title="Brasilien",Amazon Sat
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/zivanovskis-sudo/kodi-tv/main/logos/brasilien.png" group-title="Brasilien",Amazon Sat
 https://amazonsat.brasilstream.com.br/hls/amazonsat/index.m3u8
-#EXTINF:-1 group-title="Brasilien",O Dia TV
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/zivanovskis-sudo/kodi-tv/main/logos/brasilien.png" group-title="Brasilien",O Dia TV
 https://6836041ea1117.streamlock.net/tvodia/tvodia/playlist.m3u8
-#EXTINF:-1 group-title="Brasilien",BraziTV
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/zivanovskis-sudo/kodi-tv/main/logos/brasilien.png" group-title="Brasilien",BraziTV
 https://live.cbtvnow.com/hls/stream.m3u8
-#EXTINF:-1 group-title="Brasilien",TV Aparecida
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/zivanovskis-sudo/kodi-tv/main/logos/brasilien.png" group-title="Brasilien",TV Aparecida
 https://cdn.jmvstream.com/w/LVW-9716/LVW9716_HbtQtezcaw/playlist.m3u8
-#EXTINF:-1 group-title="Brasilien",Canal Gov
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/zivanovskis-sudo/kodi-tv/main/logos/brasilien.png" group-title="Brasilien",Canal Gov
 https://canalgov-stream.ebc.com.br/index.m3u8
-#EXTINF:-1 group-title="Brasilien",TV Câmara
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/zivanovskis-sudo/kodi-tv/main/logos/brasilien.png" group-title="Brasilien",TV Câmara
 https://stream3.camara.gov.br/tv1/manifest.m3u8
-#EXTINF:-1 group-title="Brasilien;Brasilien Musik",Trace Brasil
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/zivanovskis-sudo/kodi-tv/main/logos/brasilien-musik.png" group-title="Brasilien;Brasilien Musik",Trace Brasil
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01131-tracetv-tracebrazuca-samsungbr/playlist.m3u8
-#EXTINF:-1 group-title="Brasilien;Brasilien Musik",Play TV
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/zivanovskis-sudo/kodi-tv/main/logos/brasilien-musik.png" group-title="Brasilien;Brasilien Musik",Play TV
 https://isaocorp.cloudecast.com/playtv/index.m3u8
-#EXTINF:-1 group-title="Brasilien;Brasilien Musik",Lamore Rock Show
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/zivanovskis-sudo/kodi-tv/main/logos/brasilien-musik.png" group-title="Brasilien;Brasilien Musik",Lamore Rock Show
 https://a.cdni.live/rodrigo2364/rodrigo2364/playlist.m3u8
-#EXTINF:-1 group-title="Brasilien;Brasilien Musik",Catve FM
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/zivanovskis-sudo/kodi-tv/main/logos/brasilien-musik.png" group-title="Brasilien;Brasilien Musik",Catve FM
 https://5b33b873179a2.streamlock.net:1443/radiocamera/livestream/playlist.m3u8
-#EXTINF:-1 group-title="Portugal",RTP 1 (Test)
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/zivanovskis-sudo/kodi-tv/main/logos/portugal.png" group-title="Portugal",RTP 1 (Test)
 #EXTVLCOPT:http-referrer=https://www.rtp.pt/play/direto/rtp1
 https://streaming-live.rtp.pt/liverepeater/rtp1HD.smil/playlist.m3u8
-#EXTINF:-1 group-title="Portugal",RTP Mundo (Test)
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/zivanovskis-sudo/kodi-tv/main/logos/portugal.png" group-title="Portugal",RTP Mundo (Test)
 #EXTVLCOPT:http-referrer=https://www.rtp.pt/play/direto/rtpinternacional
 https://streaming-live.rtp.pt/liverepeater/smil:rtpi.smil/playlist.m3u8
-#EXTINF:-1 group-title="Portugal",RTP Notícias (Test)
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/zivanovskis-sudo/kodi-tv/main/logos/portugal.png" group-title="Portugal",RTP Notícias (Test)
 #EXTVLCOPT:http-referrer=https://www.rtp.pt/play/direto/rtpnoticias
 https://streaming-live.rtp.pt/livetvhlsDVR/rtpnHDdvr.smil/playlist.m3u8
-#EXTINF:-1 group-title="Portugal",SIC Replay
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/zivanovskis-sudo/kodi-tv/main/logos/portugal.png" group-title="Portugal",SIC Replay
 https://production-fast-sic.content.okast.tv/fa2e8c4385712f9a7dce4ff2dcebac2e/channels/d9070446-8448-455e-8075-773b1ba12562/bec73a74-9427-4443-9829-dc5aba354a07/index.m3u8
-#EXTINF:-1 group-title="Portugal",SIC Alta Definição
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/zivanovskis-sudo/kodi-tv/main/logos/portugal.png" group-title="Portugal",SIC Alta Definição
 https://production-fast-sic.content.okast.tv/fa2e8c4385712f9aa54bbe52b1bd9b6b/channels/d9070446-8448-455e-8075-773b1ba12562/cf37a93d-f1fe-472f-b03a-13b53377746b/index.m3u8
-#EXTINF:-1 group-title="Portugal",Porto Canal
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/zivanovskis-sudo/kodi-tv/main/logos/portugal.png" group-title="Portugal",Porto Canal
 https://pull-live-156-1.global.ssl.fastly.net/pc5865dc25400thmb-ea6bf03b14fa318f7133/smil:pc1-jhrgyuoqe5865db-68tkgb14fa318f7133f03.smil/playlist.m3u8
-#EXTINF:-1 group-title="Portugal",Euronews Português
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/zivanovskis-sudo/kodi-tv/main/logos/portugal.png" group-title="Portugal",Euronews Português
 https://6e52fb8b.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmxheHhUVi1ldV9FdXJvbmV3c1BvcnR1Z3Vlc19ITFM/playlist.m3u8
-#EXTINF:-1 group-title="Portugal",ARTV Parlamento
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/zivanovskis-sudo/kodi-tv/main/logos/portugal.png" group-title="Portugal",ARTV Parlamento
 https://playout172.livextend.cloud/liveiframe/_definst_/liveartvabr/playlist.m3u8
-#EXTINF:-1 group-title="Portugal",ADB TV
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/zivanovskis-sudo/kodi-tv/main/logos/portugal.png" group-title="Portugal",ADB TV
 https://live-tv.waytv.pt/adbtv/adbtv/playlist.m3u8
-#EXTINF:-1 group-title="Portugal",Way TV
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/zivanovskis-sudo/kodi-tv/main/logos/portugal.png" group-title="Portugal",Way TV
 https://wayonecloud.b-cdn.net/waytv/waytv1/playlist.m3u8
-#EXTINF:-1 group-title="Portugal",Televisão do Sul
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/zivanovskis-sudo/kodi-tv/main/logos/portugal.png" group-title="Portugal",Televisão do Sul
 https://load-balancer.azotosolutions.com/cdnedge36/canale5/playlist.m3u8
-#EXTINF:-1 group-title="Portugal",Na Minha Terra TV
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/zivanovskis-sudo/kodi-tv/main/logos/portugal.png" group-title="Portugal",Na Minha Terra TV
 https://rtmp.w2.stream-sx.com/live/K6Ole9wB/index.m3u8
-#EXTINF:-1 group-title="Portugal",RFPtv
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/zivanovskis-sudo/kodi-tv/main/logos/portugal.png" group-title="Portugal",RFPtv
 https://video03.logicahost.com.br/rfptv/rfptv/playlist.m3u8
-#EXTINF:-1 group-title="Portugal",Assim é Portugal
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/zivanovskis-sudo/kodi-tv/main/logos/portugal.png" group-title="Portugal",Assim é Portugal
 https://video04.logicahost.com.br/assimeportugal/assimeportugal/playlist.m3u8
-#EXTINF:-1 group-title="Portugal;Portugal Musik",ON FM TV
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/zivanovskis-sudo/kodi-tv/main/logos/portugal-musik.png" group-title="Portugal;Portugal Musik",ON FM TV
 https://5ce9406b73c33.streamlock.net/ONFM/livestream/playlist.m3u8
-#EXTINF:-1 group-title="Portugal Musik",Rádio Comercial (Radio)
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/zivanovskis-sudo/kodi-tv/main/logos/portugal-musik.png" group-title="Portugal Musik",Rádio Comercial (Radio)
 https://stream-hls.bauermedia.pt/comercial.aac/playlist.m3u8
-#EXTINF:-1 group-title="Portugal Musik",M80 (Radio)
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/zivanovskis-sudo/kodi-tv/main/logos/portugal-musik.png" group-title="Portugal Musik",M80 (Radio)
 https://stream-hls.bauermedia.pt/m80.aac/playlist.m3u8
-#EXTINF:-1 group-title="Portugal Musik",Cidade FM (Radio)
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/zivanovskis-sudo/kodi-tv/main/logos/portugal-musik.png" group-title="Portugal Musik",Cidade FM (Radio)
 https://stream-hls.bauermedia.pt/cidade.aac/playlist.m3u8
-#EXTINF:-1 group-title="Portugal Musik",Smooth FM (Radio)
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/zivanovskis-sudo/kodi-tv/main/logos/portugal-musik.png" group-title="Portugal Musik",Smooth FM (Radio)
 https://stream-hls.bauermedia.pt/smooth.aac/playlist.m3u8
-#EXTINF:-1 group-title="Portugal Musik",RTP Fado (Radio)
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/zivanovskis-sudo/kodi-tv/main/logos/portugal-musik.png" group-title="Portugal Musik",RTP Fado (Radio)
 https://streaming-live.rtp.pt/liveradio/antena1fado80a/playlist.m3u8
-#EXTINF:-1 group-title="Portugal Musik",RTP Antena 3 (Radio)
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/zivanovskis-sudo/kodi-tv/main/logos/portugal-musik.png" group-title="Portugal Musik",RTP Antena 3 (Radio)
 https://streaming-live.rtp.pt/liveradio/antena380a/playlist.m3u8
-#EXTINF:-1 group-title="Deutschland",Das Erste
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/zivanovskis-sudo/kodi-tv/main/logos/deutschland.png" group-title="Deutschland",Das Erste
 https://daserste-live.ard-mcdn.de/daserste/live/hls/de/master.m3u8
-#EXTINF:-1 group-title="Deutschland",ZDF
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/zivanovskis-sudo/kodi-tv/main/logos/deutschland.png" group-title="Deutschland",ZDF
 https://zdf-hls-15.akamaized.net/hls/live/2016498/de/high/master.m3u8
-#EXTINF:-1 group-title="Deutschland",ZDFneo
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/zivanovskis-sudo/kodi-tv/main/logos/deutschland.png" group-title="Deutschland",ZDFneo
 https://zdf-hls-16.akamaized.net/hls/live/2016499/de/high/master.m3u8
-#EXTINF:-1 group-title="Deutschland",ZDFinfo
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/zivanovskis-sudo/kodi-tv/main/logos/deutschland.png" group-title="Deutschland",ZDFinfo
 https://zdf-hls-17.akamaized.net/hls/live/2016500/de/high/master.m3u8
-#EXTINF:-1 group-title="Deutschland",3sat
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/zivanovskis-sudo/kodi-tv/main/logos/deutschland.png" group-title="Deutschland",3sat
 https://zdf-hls-18.akamaized.net/hls/live/2016501/dach/high/master.m3u8
-#EXTINF:-1 group-title="Deutschland",ARTE
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/zivanovskis-sudo/kodi-tv/main/logos/deutschland.png" group-title="Deutschland",ARTE
 https://artesimulcast.akamaized.net/hls/live/2030993/artelive_de/index.m3u8
-#EXTINF:-1 group-title="Deutschland",ONE
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/zivanovskis-sudo/kodi-tv/main/logos/deutschland.png" group-title="Deutschland",ONE
 https://mcdn-one.ard.de/ardone/hls/master.m3u8
-#EXTINF:-1 group-title="Deutschland",KiKA
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/zivanovskis-sudo/kodi-tv/main/logos/deutschland.png" group-title="Deutschland",KiKA
 https://kikageohls.akamaized.net/hls/live/2022693/livetvkika_de/master.m3u8
-#EXTINF:-1 group-title="Deutschland",phoenix
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/zivanovskis-sudo/kodi-tv/main/logos/deutschland.png" group-title="Deutschland",phoenix
 https://zdf-hls-19.akamaized.net/hls/live/2016502/de/high/master.m3u8
-#EXTINF:-1 group-title="Deutschland",tagesschau24
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/zivanovskis-sudo/kodi-tv/main/logos/deutschland.png" group-title="Deutschland",tagesschau24
 https://tagesschau.akamaized.net/hls/live/2020115/tagesschau/tagesschau_1/master.m3u8
-#EXTINF:-1 group-title="Deutschland",ARD alpha
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/zivanovskis-sudo/kodi-tv/main/logos/deutschland.png" group-title="Deutschland",ARD alpha
 https://mcdn.br.de/br/fs/ard_alpha/hls/de/master.m3u8
-#EXTINF:-1 group-title="Deutschland",WDR
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/zivanovskis-sudo/kodi-tv/main/logos/deutschland.png" group-title="Deutschland",WDR
 https://wdr-live.ard-mcdn.de/wdr/live/hls/de/master.m3u8
-#EXTINF:-1 group-title="Deutschland",NDR
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/zivanovskis-sudo/kodi-tv/main/logos/deutschland.png" group-title="Deutschland",NDR
 https://mcdn.ndr.de/ndr/hls/ndr_fs/ndr_nds/master.m3u8
-#EXTINF:-1 group-title="Deutschland",BR
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/zivanovskis-sudo/kodi-tv/main/logos/deutschland.png" group-title="Deutschland",BR
 https://mcdn.br.de/br/fs/bfs_sued/hls/de/master.m3u8
-#EXTINF:-1 group-title="Deutschland",MDR
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/zivanovskis-sudo/kodi-tv/main/logos/deutschland.png" group-title="Deutschland",MDR
 https://mdrtvsnhls.akamaized.net/hls/live/2016928/mdrtvsn/index.m3u8
-#EXTINF:-1 group-title="Deutschland",SWR
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/zivanovskis-sudo/kodi-tv/main/logos/deutschland.png" group-title="Deutschland",SWR
 https://swrbwd-hls.akamaized.net/hls/live/2018672/swrbwd/master.m3u8
-#EXTINF:-1 group-title="Deutschland",hr
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/zivanovskis-sudo/kodi-tv/main/logos/deutschland.png" group-title="Deutschland",hr
 https://hr-live.ard-mcdn.de/hr/live/hls/de/master.m3u8
-#EXTINF:-1 group-title="Deutschland",rbb
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/zivanovskis-sudo/kodi-tv/main/logos/deutschland.png" group-title="Deutschland",rbb
 https://rbb-hls-berlin.akamaized.net/hls/live/2017824/rbb_berlin/index.m3u8
-#EXTINF:-1 group-title="Deutschland",SR
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/zivanovskis-sudo/kodi-tv/main/logos/deutschland.png" group-title="Deutschland",SR
 https://srfs.akamaized.net/hls/live/689649/srfsgeo/index.m3u8
-#EXTINF:-1 group-title="Deutschland",Radio Bremen TV
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/zivanovskis-sudo/kodi-tv/main/logos/deutschland.png" group-title="Deutschland",Radio Bremen TV
 https://rbhlslive.akamaized.net/hls/live/2020435/rbfs/master.m3u8
-#EXTINF:-1 group-title="Deutschland",Welt der Wunder TV
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/zivanovskis-sudo/kodi-tv/main/logos/deutschland.png" group-title="Deutschland",Welt der Wunder TV
 https://wdw.iptv-playoutcenter.de/wdw/wdw1/playlist.m3u8
-#EXTINF:-1 group-title="Deutschland",More Than Sports TV
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/zivanovskis-sudo/kodi-tv/main/logos/deutschland.png" group-title="Deutschland",More Than Sports TV
 https://mts1.iptv-playoutcenter.de/mts/mts-web/playlist.m3u8
-#EXTINF:-1 group-title="Deutschland",Red Bull TV
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/zivanovskis-sudo/kodi-tv/main/logos/deutschland.png" group-title="Deutschland",Red Bull TV
 https://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master.m3u8
-#EXTINF:-1 group-title="Deutschland",Euronews Deutsch
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/zivanovskis-sudo/kodi-tv/main/logos/deutschland.png" group-title="Deutschland",Euronews Deutsch
 https://575b7833.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmxheHhUVi1ldV9FdXJvbmV3c0RldXRzY2hfSExT/playlist.m3u8
-#EXTINF:-1 group-title="Deutschland",FilmGold (Filme)
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/zivanovskis-sudo/kodi-tv/main/logos/deutschland.png" group-title="Deutschland",FilmGold (Filme)
 https://mainstreamfilmgold-rakuten.amagi.tv/playlist.m3u8
-#EXTINF:-1 group-title="Deutschland",MyTime Movie Network (Filme)
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/zivanovskis-sudo/kodi-tv/main/logos/deutschland.png" group-title="Deutschland",MyTime Movie Network (Filme)
 https://appletree-mytimemoviegerman-rakuten.amagi.tv/playlist.m3u8
-#EXTINF:-1 group-title="Deutschland",Bibel TV
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/zivanovskis-sudo/kodi-tv/main/logos/deutschland.png" group-title="Deutschland",Bibel TV
 https://bibint01.iptv-playoutcenter.de/bibint01/bibint01.stream_all/playlist.m3u8
-#EXTINF:-1 group-title="Deutschland",HSE
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/zivanovskis-sudo/kodi-tv/main/logos/deutschland.png" group-title="Deutschland",HSE
 https://hse24.akamaized.net/hls/live/2006663/hse24/playlist.m3u8
-#EXTINF:-1 group-title="Deutschland",QVC
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/zivanovskis-sudo/kodi-tv/main/logos/deutschland.png" group-title="Deutschland",QVC
 https://qvcde-live.akamaized.net/hls/live/2097104/qvc/master.m3u8
-#EXTINF:-1 group-title="Deutschland;Deutschland Musik",Deluxe Music
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/zivanovskis-sudo/kodi-tv/main/logos/deutschland-musik.png" group-title="Deutschland;Deutschland Musik",Deluxe Music
 https://sdn-global-live-streaming-packager-cache.3qsdn.com/13456/13456_264_live.m3u8
-#EXTINF:-1 group-title="Deutschland;Deutschland Musik",Deluxe Dance
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/zivanovskis-sudo/kodi-tv/main/logos/deutschland-musik.png" group-title="Deutschland;Deutschland Musik",Deluxe Dance
 https://sdn-global-live-streaming-packager-cache.3qsdn.com/64733/64733_264_live.m3u8
-#EXTINF:-1 group-title="Deutschland;Deutschland Musik",Deluxe Rap
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/zivanovskis-sudo/kodi-tv/main/logos/deutschland-musik.png" group-title="Deutschland;Deutschland Musik",Deluxe Rap
 https://sdn-global-live-streaming-packager-cache.3qsdn.com/65183/65183_264_live.m3u8
-#EXTINF:-1 group-title="Deutschland;Deutschland Musik",Vevo Pop Germany
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/zivanovskis-sudo/kodi-tv/main/logos/deutschland-musik.png" group-title="Deutschland;Deutschland Musik",Vevo Pop Germany
 https://amg00056-amg00056c7-rakuten-de-3245.playouts.now.amagi.tv/playlist.m3u8
-#EXTINF:-1 group-title="Deutschland;Deutschland Musik",Vevo Schlager Pop
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/zivanovskis-sudo/kodi-tv/main/logos/deutschland-musik.png" group-title="Deutschland;Deutschland Musik",Vevo Schlager Pop
 https://amg00056-amg00056c15-rakuten-it-3241.playouts.now.amagi.tv/playlist.m3u8
-#EXTINF:-1 group-title="Deutschland;Deutschland Musik",Volksmusik TV
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/zivanovskis-sudo/kodi-tv/main/logos/deutschland-musik.png" group-title="Deutschland;Deutschland Musik",Volksmusik TV
 https://vmtv.iptv-playoutcenter.de/vmtv/vmtv1/playlist.m3u8
-#EXTINF:-1 group-title="Deutschland;Deutschland Musik",Folx Music Television
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/zivanovskis-sudo/kodi-tv/main/logos/deutschland-musik.png" group-title="Deutschland;Deutschland Musik",Folx Music Television
 https://folxapp.b-cdn.net/1080p/index.m3u8
-#EXTINF:-1 group-title="Deutschland;Deutschland Musik",One Music Television
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/zivanovskis-sudo/kodi-tv/main/logos/deutschland-musik.png" group-title="Deutschland;Deutschland Musik",One Music Television
 https://oneapp.b-cdn.net/1080p/index.m3u8
-#EXTINF:-1 group-title="Deutschland;Deutschland Musik",Zwei Music Television
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/zivanovskis-sudo/kodi-tv/main/logos/deutschland-musik.png" group-title="Deutschland;Deutschland Musik",Zwei Music Television
 https://zweiapp.b-cdn.net/1080p/index.m3u8
-#EXTINF:-1 group-title="Deutschland;Deutschland Musik",1LIVE (WDR)
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/zivanovskis-sudo/kodi-tv/main/logos/deutschland-musik.png" group-title="Deutschland;Deutschland Musik",1LIVE (WDR)
 https://wdrfsww247.akamaized.net/hls/live/2009628/wdr_msl4_fs247ww/master.m3u8
-#EXTINF:-1 group-title="Deutschland;Deutschland Musik",SWR3 Visual Radio
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/zivanovskis-sudo/kodi-tv/main/logos/deutschland-musik.png" group-title="Deutschland;Deutschland Musik",SWR3 Visual Radio
 https://swrswr3vr-hls.akamaized.net/hls/live/2018683/swr3vr/master.m3u8
-#EXTINF:-1 group-title="Deutschland;Deutschland Musik",Bibel TV Musik
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/zivanovskis-sudo/kodi-tv/main/logos/deutschland-musik.png" group-title="Deutschland;Deutschland Musik",Bibel TV Musik
 https://bibeltv03.iptv-playoutcenter.de/bibeltv03/bibeltv03.stream_1/playlist.m3u8
-#EXTINF:-1 group-title="Russland",Mir
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/zivanovskis-sudo/kodi-tv/main/logos/russland.png" group-title="Russland",Mir
 http://hls.mirtv.cdnvideo.ru/mirtv-parampublish/mirtv_2500/playlist.m3u8
-#EXTINF:-1 group-title="Russland",Mir 24
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/zivanovskis-sudo/kodi-tv/main/logos/russland.png" group-title="Russland",Mir 24
 http://hls.mirtv.cdnvideo.ru/mirtv-parampublish/mir24_2500/playlist.m3u8
-#EXTINF:-1 group-title="Russland",RBK TV
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/zivanovskis-sudo/kodi-tv/main/logos/russland.png" group-title="Russland",RBK TV
 http://online-video.rbc.ru/online2/rbctv.m3u8
-#EXTINF:-1 group-title="Russland",DW Russisch
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/zivanovskis-sudo/kodi-tv/main/logos/russland.png" group-title="Russland",DW Russisch
 https://dwamdstream110.akamaized.net/hls/live/2017971/dwstream110/master.m3u8
-#EXTINF:-1 group-title="Russland",TNV Tatarstan
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/zivanovskis-sudo/kodi-tv/main/logos/russland.png" group-title="Russland",TNV Tatarstan
 https://user91229.clients-cdnnow.ru/hls/user91229_1.m3u8
-#EXTINF:-1 group-title="Russland",Bolschaja Asia
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/zivanovskis-sudo/kodi-tv/main/logos/russland.png" group-title="Russland",Bolschaja Asia
 http://live-bigasia.cdnvideo.ru/bigasia/bigasia.smil/playlist.m3u8
-#EXTINF:-1 group-title="Russland",Solnze
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/zivanovskis-sudo/kodi-tv/main/logos/russland.png" group-title="Russland",Solnze
 https://tv.mediacdn.ru/live/solntse/playlist.m3u8
-#EXTINF:-1 group-title="Russland",FON TV
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/zivanovskis-sudo/kodi-tv/main/logos/russland.png" group-title="Russland",FON TV
 https://fontvlive.mediacdn.ru/stream/fontv/playlist.m3u8
-#EXTINF:-1 group-title="Russland",Klukva TV
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/zivanovskis-sudo/kodi-tv/main/logos/russland.png" group-title="Russland",Klukva TV
 https://klukva.mediacdn.ru/cdn/klukva/playlist.m3u8
-#EXTINF:-1 group-title="Russland",Istoki
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/zivanovskis-sudo/kodi-tv/main/logos/russland.png" group-title="Russland",Istoki
 https://istoki.tv/live/stream1/playlist.m3u8
-#EXTINF:-1 group-title="Russland",Univer TV
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/zivanovskis-sudo/kodi-tv/main/logos/russland.png" group-title="Russland",Univer TV
 https://cdn.universmotri.ru/live/smil:univer.smil/playlist.m3u8
-#EXTINF:-1 group-title="Russland",Moj Mir
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/zivanovskis-sudo/kodi-tv/main/logos/russland.png" group-title="Russland",Moj Mir
 https://moymir.ru/hls/onair.m3u8
-#EXTINF:-1 group-title="Russland",Sojus (Kirche)
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/zivanovskis-sudo/kodi-tv/main/logos/russland.png" group-title="Russland",Sojus (Kirche)
 https://hls-tvsoyuz.cdnvideo.ru/tvsoyuz/soyuz/playlist.m3u8
-#EXTINF:-1 group-title="Russland;Russland Musik",RU.TV
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/zivanovskis-sudo/kodi-tv/main/logos/russland-musik.png" group-title="Russland;Russland Musik",RU.TV
 https://bl.rutube.ru/livestream/b1eb8e90d7e636677b3eb73b4fcbb717/index.m3u8?e=2069285076&s=d-E-bxKy2v3EEJ94RQX9CA&scheme=https
-#EXTINF:-1 group-title="Russland;Russland Musik",Strana FM TV
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/zivanovskis-sudo/kodi-tv/main/logos/russland-musik.png" group-title="Russland;Russland Musik",Strana FM TV
 http://live.stranafm.cdnvideo.ru/stranafm/stranafm_hd.sdp/playlist.m3u8
-#EXTINF:-1 group-title="Russland;Russland Musik",Dance Hits 80
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/zivanovskis-sudo/kodi-tv/main/logos/russland-musik.png" group-title="Russland;Russland Musik",Dance Hits 80
 http://dancehits80.denvs.ru:8080/index.m3u8
-#EXTINF:-1 group-title="Russland;Russland Musik",Mus Sojus (Kirche)
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/zivanovskis-sudo/kodi-tv/main/logos/russland-musik.png" group-title="Russland;Russland Musik",Mus Sojus (Kirche)
 https://hls-tvsoyuz.cdnvideo.ru/tvsoyuz2/muzsoyuz.6fw0-58xp-acts-esy0/playlist.m3u8
-#EXTINF:-1 group-title="Russland Musik",Russkoje Radio (Radio)
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/zivanovskis-sudo/kodi-tv/main/logos/russland-musik.png" group-title="Russland Musik",Russkoje Radio (Radio)
 https://rusradio.hostingradio.ru/rusradio96.aacp
-#EXTINF:-1 group-title="Russland Musik",Hit FM (Radio)
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/zivanovskis-sudo/kodi-tv/main/logos/russland-musik.png" group-title="Russland Musik",Hit FM (Radio)
 https://hitfm.hostingradio.ru/hitfm96.aacp
-#EXTINF:-1 group-title="Russland Musik",Radio Record (Radio)
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/zivanovskis-sudo/kodi-tv/main/logos/russland-musik.png" group-title="Russland Musik",Radio Record (Radio)
 https://hls-01-radiorecord.hostingradio.ru/record/112/playlist.m3u8
-#EXTINF:-1 group-title="Russland Musik",DFM (Radio)
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/zivanovskis-sudo/kodi-tv/main/logos/russland-musik.png" group-title="Russland Musik",DFM (Radio)
 https://hls-01-dfm.hostingradio.ru/dfm/96/playlist.m3u8
-#EXTINF:-1 group-title="Russland Musik",Retro FM (Radio)
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/zivanovskis-sudo/kodi-tv/main/logos/russland-musik.png" group-title="Russland Musik",Retro FM (Radio)
 https://hls-01-retro.emgsound.ru/12/playlist.m3u8
-#EXTINF:-1 group-title="USA",ABC News Live
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/zivanovskis-sudo/kodi-tv/main/logos/usa.png" group-title="USA",ABC News Live
 https://abcnews-livestreams.akamaized.net/out/v1/42a9b78d0a1f4b6599bbdfb1ae512bc4/abcn-live-01-cmaf-manifest/abcn-live-01-index.m3u8
-#EXTINF:-1 group-title="USA",NBC News NOW
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/zivanovskis-sudo/kodi-tv/main/logos/usa.png" group-title="USA",NBC News NOW
 https://xumo-drct-nbcnn-ir8ze.fast.nbcuni.com/live/master.m3u8
-#EXTINF:-1 group-title="USA",CBS News
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/zivanovskis-sudo/kodi-tv/main/logos/usa.png" group-title="USA",CBS News
 https://cbsn-us.cbsnstream.cbsnews.com/out/v1/55a8648e8f134e82a470f83d562deeca/master.m3u8
-#EXTINF:-1 group-title="USA",LiveNOW from FOX
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/zivanovskis-sudo/kodi-tv/main/logos/usa.png" group-title="USA",LiveNOW from FOX
 https://amg00488-foxdigital-livenowbyfox-lgus-y0a81.amagi.tv/playlist/amg00488-foxdigital-livenowbyfox-lgus/playlist.m3u8
-#EXTINF:-1 group-title="USA",CNN International
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/zivanovskis-sudo/kodi-tv/main/logos/usa.png" group-title="USA",CNN International
 https://d3bp6dwmpbdajl.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-ury0meh5m4nzm/index.m3u8
-#EXTINF:-1 group-title="USA",Bloomberg TV
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/zivanovskis-sudo/kodi-tv/main/logos/usa.png" group-title="USA",Bloomberg TV
 https://bloomberg.com/media-manifest/streams/us.m3u8
-#EXTINF:-1 group-title="USA",Bloomberg Originals
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/zivanovskis-sudo/kodi-tv/main/logos/usa.png" group-title="USA",Bloomberg Originals
 https://bloomberg.com/media-manifest/streams/qt.m3u8
-#EXTINF:-1 group-title="USA",Scripps News
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/zivanovskis-sudo/kodi-tv/main/logos/usa.png" group-title="USA",Scripps News
 https://aka-live1050.delivery.roku.com/a48b72c9-5755-4ede-9dac-9e51e4ca5cc8/t2-origin/out/v1/live.m3u8
-#EXTINF:-1 group-title="USA",Reuters Now
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/zivanovskis-sudo/kodi-tv/main/logos/usa.png" group-title="USA",Reuters Now
 https://amg00453-reuters-amg00453c1-xumo-us-2073.playouts.now.amagi.tv/reuters-reuters-hls/playlist.m3u8
-#EXTINF:-1 group-title="USA",Cheddar News
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/zivanovskis-sudo/kodi-tv/main/logos/usa.png" group-title="USA",Cheddar News
 https://hls.livecdn.io/cheddar.com/cheddar/playlist.m3u8
-#EXTINF:-1 group-title="USA",Newsmax 2
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/zivanovskis-sudo/kodi-tv/main/logos/usa.png" group-title="USA",Newsmax 2
 https://nmxlive.akamaized.net/hls/live/529965/Live_1/index.m3u8
-#EXTINF:-1 group-title="USA",Fox Weather
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/zivanovskis-sudo/kodi-tv/main/logos/usa.png" group-title="USA",Fox Weather
 https://247wlive.foxweather.com/stream/index.m3u8
-#EXTINF:-1 group-title="USA",WeatherNation
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/zivanovskis-sudo/kodi-tv/main/logos/usa.png" group-title="USA",WeatherNation
 https://aka-live1050.delivery.roku.com/90ba101a-eef0-4c48-b464-b5ef935b5dcb/t2-origin/out/v1/live.m3u8
-#EXTINF:-1 group-title="USA",NBC Sports NOW
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/zivanovskis-sudo/kodi-tv/main/logos/usa.png" group-title="USA",NBC Sports NOW
 https://xumo-xumoent-vc-122-sjv70.fast.nbcuni.com/live/master.m3u8
-#EXTINF:-1 group-title="USA",CBS Sports Golazo
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/zivanovskis-sudo/kodi-tv/main/logos/usa.png" group-title="USA",CBS Sports Golazo
 https://dai.google.com/linear/hls/event/7f3Wv6f7QEKfQna22jHqLQ/master.m3u8
-#EXTINF:-1 group-title="USA",beIN SPORTS XTRA
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/zivanovskis-sudo/kodi-tv/main/logos/usa.png" group-title="USA",beIN SPORTS XTRA
 https://bein-xtra-bein.amagi.tv/playlist.m3u8
-#EXTINF:-1 group-title="USA",NBC Comedy Vault
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/zivanovskis-sudo/kodi-tv/main/logos/usa.png" group-title="USA",NBC Comedy Vault
 https://xumo-xumoent-vc-105-z0vpm.fast.nbcuni.com/live/master.m3u8
-#EXTINF:-1 group-title="USA",MovieSphere (Filme)
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/zivanovskis-sudo/kodi-tv/main/logos/usa.png" group-title="USA",MovieSphere (Filme)
 https://amg00353-lionsgatestudio-moviesphere-xumo-zh5u0.amagi.tv/playlist.m3u8
-#EXTINF:-1 group-title="USA",Hallmark Movies & More (Filme)
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/zivanovskis-sudo/kodi-tv/main/logos/usa.png" group-title="USA",Hallmark Movies & More (Filme)
 https://dbrb49pjoymg4.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-ams-aws/master.m3u8?ads.xumo_channelId=99991709
-#EXTINF:-1 group-title="USA",FilmRise Classic TV
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/zivanovskis-sudo/kodi-tv/main/logos/usa.png" group-title="USA",FilmRise Classic TV
 https://d2tv4k5moji5m7.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-lu4pzh9l4b57p/master.m3u8
-#EXTINF:-1 group-title="USA",ION Plus
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/zivanovskis-sudo/kodi-tv/main/logos/usa.png" group-title="USA",ION Plus
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01438-ewscrippscompan-ionplus-tablo/playlist.m3u8
-#EXTINF:-1 group-title="USA",Court TV
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/zivanovskis-sudo/kodi-tv/main/logos/usa.png" group-title="USA",Court TV
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01438-ewscrippscompan-courttv-tablo/playlist.m3u8
-#EXTINF:-1 group-title="USA",Buzzr (Spielshows)
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/zivanovskis-sudo/kodi-tv/main/logos/usa.png" group-title="USA",Buzzr (Spielshows)
 https://buzzrota-ono.amagi.tv/playlist720p.m3u8
-#EXTINF:-1 group-title="USA",PBS Kids
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/zivanovskis-sudo/kodi-tv/main/logos/usa.png" group-title="USA",PBS Kids
 https://livestream.pbskids.org/out/v1/14507d931bbe48a69287e4850e53443c/est.m3u8
-#EXTINF:-1 group-title="USA;USA Musik",Vevo Pop
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/zivanovskis-sudo/kodi-tv/main/logos/usa-musik.png" group-title="USA;USA Musik",Vevo Pop
 https://amg00056-amg00056c6-rakuten-uk-3235.playouts.now.amagi.tv/playlist.m3u8
-#EXTINF:-1 group-title="USA;USA Musik",Vevo Hip-Hop & R&B
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/zivanovskis-sudo/kodi-tv/main/logos/usa-musik.png" group-title="USA;USA Musik",Vevo Hip-Hop & R&B
 https://amg00056-amg00056c26-rakuten-uk-3236.playouts.now.amagi.tv/playlist.m3u8
-#EXTINF:-1 group-title="USA;USA Musik",XITE Hits
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/zivanovskis-sudo/kodi-tv/main/logos/usa-musik.png" group-title="USA;USA Musik",XITE Hits
 https://xite-rakuten.amagi.tv/playlist.m3u8
-#EXTINF:-1 group-title="USA;USA Musik",Trace Urban
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/zivanovskis-sudo/kodi-tv/main/logos/usa-musik.png" group-title="USA;USA Musik",Trace Urban
 https://lightning-traceurban-samsungau.amagi.tv/playlist.m3u8
-#EXTINF:-1 group-title="USA;USA Musik",California Music Channel
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/zivanovskis-sudo/kodi-tv/main/logos/usa-musik.png" group-title="USA;USA Musik",California Music Channel
 https://cmc-cmctv-cineverse.amagi.tv/playlist.m3u8
-#EXTINF:-1 group-title="USA;USA Musik",CMC Country Music Channel
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/zivanovskis-sudo/kodi-tv/main/logos/usa-musik.png" group-title="USA;USA Musik",CMC Country Music Channel
 https://hwlive.streamingmediahosting.com/14215-live/0_obd393sh/playlist.m3u8
-#EXTINF:-1 group-title="USA;USA Musik",The Country Network
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/zivanovskis-sudo/kodi-tv/main/logos/usa-musik.png" group-title="USA;USA Musik",The Country Network
 https://amg00600-amg00600c1-thecountrynetwork-us-5497.playouts.now.amagi.tv/playlist.m3u8
-#EXTINF:-1 group-title="USA;USA Musik",Circle Country
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/zivanovskis-sudo/kodi-tv/main/logos/usa-musik.png" group-title="USA;USA Musik",Circle Country
 https://circle-xumo.amagi.tv/playlist.m3u8
-#EXTINF:-1 group-title="USA;USA Musik",TVS Music Network
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/zivanovskis-sudo/kodi-tv/main/logos/usa-musik.png" group-title="USA;USA Musik",TVS Music Network
 https://rpn.bozztv.com/gusa/gusa-tvsmusic/index.m3u8
-#EXTINF:-1 group-title="USA;USA Musik",The Indie Beat
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/zivanovskis-sudo/kodi-tv/main/logos/usa-musik.png" group-title="USA;USA Musik",The Indie Beat
 https://tv.theindiebeat.fm/hls/stream.m3u8
-#EXTINF:-1 group-title="USA;USA Musik",Harmony Gospel Music TV
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/zivanovskis-sudo/kodi-tv/main/logos/usa-musik.png" group-title="USA;USA Musik",Harmony Gospel Music TV
 https://tgn.bozztv.com/watc57/watc57-harmony/watc57-harmony/index.m3u8
-#EXTINF:-1 group-title="USA;USA Musik",ACE Country Radio
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/zivanovskis-sudo/kodi-tv/main/logos/usa-musik.png" group-title="USA;USA Musik",ACE Country Radio
 https://2-fss-1.streamhoster.com/pl_122/206858-4412960-1/playlist.m3u8
